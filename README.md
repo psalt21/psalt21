@@ -1,6 +1,6 @@
 # Phil Salter
 
-**Hands-on Software Engineering Manager** · Saratoga Springs, UT · [LinkedIn](https://www.linkedin.com/in/philipsalter)
+**Hands-on Software Engineering Manager** · Saratoga Springs, UT · [Career history & recommendations on LinkedIn](https://www.linkedin.com/in/philipsalter)
 
 Engineering management isn't status meetings and ticket hygiene. It's designing the specs, automated quality gates, and developer tooling that let a small team — and the AI coding agents working beside it — ship safely at high velocity. I lead small teams, still write production code, and build the systems I ask my teams to rely on.
 
@@ -34,6 +34,6 @@ The [**Playbook**](https://github.com/psalt21/engineering-delivery-playbook) is 
 
 TypeScript · JavaScript · React · Next.js · Node.js · Python · SQL / MongoDB · GitHub Actions
 
-## Contact
+## Background & contact
 
-[linkedin.com/in/philipsalter](https://www.linkedin.com/in/philipsalter) · [github.com/psalt21](https://github.com/psalt21)
+For full career history, leadership scope, and 36 peer and leader recommendations, see [linkedin.com/in/philipsalter](https://www.linkedin.com/in/philipsalter).
