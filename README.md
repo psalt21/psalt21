@@ -2,7 +2,7 @@
 
 **Hands-on Software Engineering Manager** · Saratoga Springs, UT · [Career history & recommendations on LinkedIn](https://www.linkedin.com/in/philipsalter)
 
-Engineering management isn't status meetings and ticket hygiene. It's designing the specs, automated quality gates, and developer tooling that let a small team — and the AI coding agents working beside it — ship safely at high velocity. I lead small teams, still write production code, and build the systems I ask my teams to rely on.
+Engineering management isn't status meetings and ticket hygiene. It's designing the specs, automated quality gates, and developer tooling that let a small team — and the AI coding agents working beside it — ship reliable production software across web, mobile, and native desktop platforms. I lead small teams, still write production code, and build the systems I ask my teams to rely on.
 
 ## Start here
 
@@ -11,12 +11,20 @@ Pick a path based on what you want to evaluate and how much time you have:
 | Time | If you want to see… | Where to go | What you'll get |
 | :--- | :--- | :--- | :--- |
 | **~30 sec** | The quick proof | [**▶ Live Interactive Walkthrough**](https://psalt21.github.io/engineering-delivery-playbook/) | Click through a real gate stopping an AI agent from skipping verification or approving its own work |
-| **~2 min** | Project & people management | [**Engineering Delivery Playbook**](https://github.com/psalt21/engineering-delivery-playbook) | Spec-first operating rules, dark/light workflow diagrams, and the CI gate engine |
-| **~3 min** | Hands-on building chops | [**RadDash Architecture**](https://github.com/psalt21/raddash-architecture) | System diagrams, sanitized UI walkthrough, and 4 tested TypeScript patterns from my private delivery tracker |
+| **~2 min** | Operating model & quality gates | [**Engineering Delivery Playbook**](https://github.com/psalt21/engineering-delivery-playbook) | Spec-first operating rules, dark/light workflow diagrams, and the CI gate engine |
+| **~3 min** | The process in action | [**Built with this process**](#built-with-this-process) | Three shipped architecture showcases spanning B2B SaaS + ERP, native macOS/iOS live show control, and delivery tooling |
 
-## How the pieces connect
+## Built with this process
 
-The [**Playbook**](https://github.com/psalt21/engineering-delivery-playbook) is the operating model I use to run delivery with engineers and AI agents. Because a process nobody enforces is just a suggestion, I built **RadDash** — a custom API-first delivery tracker that enforces lane preconditions, captioned Prove-It verification videos, bot vs. human time accounting, and webhook-driven agent loops. The production app repo is private, so [**RadDash Architecture**](https://github.com/psalt21/raddash-architecture) opens up the architecture, UI walkthrough, and real production TypeScript patterns.
+Different industries, different platforms, different failure modes — one disciplined, gate-enforced delivery system shipping real software across all three:
+
+| Showcase | Domain & Platform | What it proves |
+| :--- | :--- | :--- |
+| [**Field Ops Architecture**](https://github.com/psalt21/field-ops-architecture) | **B2B Field Operations SaaS**<br>Web + Mobile PWA · TypeScript, Next.js, ERP | Production-proven multi-role RBAC scoping, offline-resilient mobile unit rollups, role-gated deficiency workflows, and idempotent ERP billing sync *(44 tests)* |
+| [**TechDeck Architecture**](https://github.com/psalt21/techdeck-architecture) | **Live Entertainment & Show Control**<br>Native macOS + iOS · Swift, `AVAudioEngine`, DMX | Real-time audio and lighting cue execution, hardware show-safety isolation, and local-network companion remote sync *(42 tests)* |
+| [**RadDash Architecture**](https://github.com/psalt21/raddash-architecture) | **Engineering Productivity & Delivery**<br>API-First Web App · TypeScript | Custom delivery tracker enforcing lane preconditions, captioned Prove-It verification videos, bot vs. human time accounting, and webhook-driven agent loops |
+
+Because a process nobody enforces is just a suggestion, [**RadDash**](https://github.com/psalt21/raddash-architecture) operationalizes the [**Playbook**](https://github.com/psalt21/engineering-delivery-playbook) — and [**Field Ops**](https://github.com/psalt21/field-ops-architecture) and [**TechDeck**](https://github.com/psalt21/techdeck-architecture) show that same system delivering production software across completely different domains and tech stacks.
 
 ## How I lead and build
 
@@ -25,12 +33,10 @@ The [**Playbook**](https://github.com/psalt21/engineering-delivery-playbook) is 
 - **Verify behavior, then review code.** A short recording settles "does it do what we asked?" so code review stays focused on "is it sound?"
 - **Fix the system, not the person.** When a defect escapes, tighten the gate that should have caught it.
 
-## Also built *(~1 min each)*
+## Developer utilities *(~1 min each)*
 
 - [**cursorhub**](https://github.com/psalt21/cursorhub) — macOS menu bar app for Cursor IDE that preserves chat history across workspace layouts and gives a team a shared, reusable prompt library.
 - [**signal-scout**](https://github.com/psalt21/signal-scout) — macOS menu bar app that tracks RSS feeds on AI engineering processes and productivity systems, summarizes new items, and learns from thumbs up/down feedback.
-- [**techdeck-architecture**](https://github.com/psalt21/techdeck-architecture) — native macOS + iOS live show-control deck (Swift, `AVAudioEngine`, DMX lighting): system diagrams, sanitized UI, and 4 tested Swift patterns for real-time cue and show-safety logic.
-- [**field-ops-architecture**](https://github.com/psalt21/field-ops-architecture) — clean-room reference architecture for a multi-role B2B field-operations SaaS (field crews, PMs, accounting, ERP): system diagrams, synthetic mobile + dashboard views, and 4 tested TypeScript patterns for RBAC scoping, progress rollups, a deficiency state machine, and idempotent ERP sync.
 
 ## Stack
 
