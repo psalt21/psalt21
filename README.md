@@ -30,6 +30,7 @@ The [**Playbook**](https://github.com/psalt21/engineering-delivery-playbook) is 
 - [**cursorhub**](https://github.com/psalt21/cursorhub) — macOS menu bar app for Cursor IDE that preserves chat history across workspace layouts and gives a team a shared, reusable prompt library.
 - [**signal-scout**](https://github.com/psalt21/signal-scout) — macOS menu bar app that tracks RSS feeds on AI engineering processes and productivity systems, summarizes new items, and learns from thumbs up/down feedback.
 - [**techdeck-architecture**](https://github.com/psalt21/techdeck-architecture) — native macOS + iOS live show-control deck (Swift, `AVAudioEngine`, DMX lighting): system diagrams, sanitized UI, and 4 tested Swift patterns for real-time cue and show-safety logic.
+- [**field-ops-architecture**](https://github.com/psalt21/field-ops-architecture) — clean-room reference architecture for a multi-role B2B field-operations SaaS (field crews, PMs, accounting, ERP): system diagrams, synthetic mobile + dashboard views, and 4 tested TypeScript patterns for RBAC scoping, progress rollups, a deficiency state machine, and idempotent ERP sync.
 
 ## Stack
 
