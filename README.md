@@ -2,35 +2,33 @@
 
 **Hands-on Software Engineering Manager** · Saratoga Springs, UT · [LinkedIn](https://www.linkedin.com/in/philipsalter)
 
-Engineering management isn't status meetings and ticket hygiene. It's designing the specs, automated quality gates, and developer tooling that let a small team, and the AI coding agents working beside it, ship safely at high velocity. I lead small teams, still write code, and build the systems I ask my teams to rely on.
+Engineering management isn't status meetings and ticket hygiene. It's designing the specs, automated quality gates, and developer tooling that let a small team — and the AI coding agents working beside it — ship safely at high velocity. I lead small teams, still write production code, and build the systems I ask my teams to rely on.
 
-## The story across my repos
+## Start here
 
-### 1. Project and people management: the operating model
+Pick a path based on what you want to evaluate and how much time you have:
 
-**[Engineering Delivery Playbook](https://github.com/psalt21/engineering-delivery-playbook)** is how I run delivery with engineers and AI agents: written specs before work starts, machine-checkable quality gates, a recorded Prove-It that shows behavior before anyone reads the diff, and human approval before anything ships.
+| Time | If you want to see… | Where to go | What you'll get |
+| :--- | :--- | :--- | :--- |
+| **~30 sec** | The quick proof | [**▶ Live Interactive Walkthrough**](https://psalt21.github.io/engineering-delivery-playbook/) | Click through a real gate stopping an AI agent from skipping verification or approving its own work |
+| **~2 min** | Project & people management | [**Engineering Delivery Playbook**](https://github.com/psalt21/engineering-delivery-playbook) | Spec-first operating rules, dark/light workflow diagrams, and the CI gate engine |
+| **~3 min** | Hands-on building chops | [**RadDash Architecture**](https://github.com/psalt21/raddash-architecture) | System diagrams, sanitized UI walkthrough, and 4 tested TypeScript patterns from my private delivery tracker |
 
-**▶ [Try the 30-second interactive walkthrough](https://psalt21.github.io/engineering-delivery-playbook/)** and watch the API stop an agent from skipping proof or approving its own work.
+## How the pieces connect
 
-### 2. Hands-on building: enforcing the model in software
-
-A process nobody enforces is a suggestion, so I designed and built the enforcement myself: **[RadDash Architecture](https://github.com/psalt21/raddash-architecture)**. RadDash is a custom API-first delivery tracker with lane preconditions, captioned Prove-It verification videos, bot vs. human time accounting, and webhook-driven agent loops. The production repo is private. The showcase has system architecture diagrams, a sanitized UI walkthrough, and four tested TypeScript patterns taken from production.
-
-### 3. Developer tooling for AI-assisted work
-
-Good process needs good tooling around the people using it, and I build that too.
-
-| Project | Why it's part of the story |
-| --- | --- |
-| [**cursorhub**](https://github.com/psalt21/cursorhub) | A macOS menu bar app for [Cursor IDE](https://cursor.sh). It fixes a daily friction point (losing chat history when a project is opened differently) and gives a team a shared, reusable prompt library. That is how good AI-assisted practices spread beyond one person. |
-| [**signal-scout**](https://github.com/psalt21/signal-scout) | A macOS menu bar app that watches RSS feeds for one topic, "AI engineering processes and productivity systems", summarizes new items, and learns from thumbs up/down. It keeps my own practice current as the tools change quickly. |
+The [**Playbook**](https://github.com/psalt21/engineering-delivery-playbook) is the operating model I use to run delivery with engineers and AI agents. Because a process nobody enforces is just a suggestion, I built **RadDash** — a custom API-first delivery tracker that enforces lane preconditions, captioned Prove-It verification videos, bot vs. human time accounting, and webhook-driven agent loops. The production app repo is private, so [**RadDash Architecture**](https://github.com/psalt21/raddash-architecture) opens up the architecture, UI walkthrough, and real production TypeScript patterns.
 
 ## How I lead and build
 
 - **Spec first.** If acceptance criteria aren't written, the work isn't ready to start.
 - **Machines check what machines can check.** CI, security scans, and API gates run before a person spends attention.
-- **Verify behavior, then review code.** A short recording settles "does it do what we asked?" so review can focus on "is it sound?"
-- **Fix the system, not the person.** When a defect escapes, I tighten the gate that should have caught it.
+- **Verify behavior, then review code.** A short recording settles "does it do what we asked?" so code review stays focused on "is it sound?"
+- **Fix the system, not the person.** When a defect escapes, tighten the gate that should have caught it.
+
+## Also built *(~1 min each)*
+
+- [**cursorhub**](https://github.com/psalt21/cursorhub) — macOS menu bar app for Cursor IDE that preserves chat history across workspace layouts and gives a team a shared, reusable prompt library.
+- [**signal-scout**](https://github.com/psalt21/signal-scout) — macOS menu bar app that tracks RSS feeds on AI engineering processes and productivity systems, summarizes new items, and learns from thumbs up/down feedback.
 
 ## Stack
 
