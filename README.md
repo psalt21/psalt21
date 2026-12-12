@@ -6,15 +6,17 @@ Engineering management isn't status meetings and ticket hygiene. It's designing 
 
 ## The story across my repos
 
-### 1. Define the operating system, then enforce it in code
+### 1. Project and people management: the operating model
 
-**[Engineering Delivery Playbook](https://github.com/psalt21/engineering-delivery-playbook)** is how I run delivery: written specs before work starts, machine-checkable quality gates, a recorded Prove-It that shows behavior before anyone reads the diff, and human approval before anything ships. The same rules apply to engineers and AI agents.
+**[Engineering Delivery Playbook](https://github.com/psalt21/engineering-delivery-playbook)** is how I run delivery with engineers and AI agents: written specs before work starts, machine-checkable quality gates, a recorded Prove-It that shows behavior before anyone reads the diff, and human approval before anything ships.
 
 **▶ [Try the 30-second interactive walkthrough](https://psalt21.github.io/engineering-delivery-playbook/)** and watch the API stop an agent from skipping proof or approving its own work.
 
-A process nobody enforces is a suggestion, so I built the enforcement: **[RadDash](https://github.com/psalt21/engineering-delivery-playbook/tree/main/raddash)**, a custom API-first delivery tracker. It runs lane preconditions, captioned Prove-It verification videos, bot vs. human time accounting, and webhook-driven agent loops in production. The app repo is private; the [architecture, UI walkthrough, and four tested code patterns](https://github.com/psalt21/engineering-delivery-playbook/tree/main/raddash) are public.
+### 2. Hands-on building: enforcing the model in software
 
-### 2. Equip engineers and scale AI-assisted work
+A process nobody enforces is a suggestion, so I designed and built the enforcement myself: **[RadDash Architecture](https://github.com/psalt21/raddash-architecture)**. RadDash is a custom API-first delivery tracker with lane preconditions, captioned Prove-It verification videos, bot vs. human time accounting, and webhook-driven agent loops. The production repo is private. The showcase has system architecture diagrams, a sanitized UI walkthrough, and four tested TypeScript patterns taken from production.
+
+### 3. Developer tooling for AI-assisted work and scale AI-assisted work
 
 Good process needs good tooling around the people using it, and I build that too.
 
