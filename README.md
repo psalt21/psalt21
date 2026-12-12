@@ -16,7 +16,7 @@ Engineering management isn't status meetings and ticket hygiene. It's designing 
 
 A process nobody enforces is a suggestion, so I designed and built the enforcement myself: **[RadDash Architecture](https://github.com/psalt21/raddash-architecture)**. RadDash is a custom API-first delivery tracker with lane preconditions, captioned Prove-It verification videos, bot vs. human time accounting, and webhook-driven agent loops. The production repo is private. The showcase has system architecture diagrams, a sanitized UI walkthrough, and four tested TypeScript patterns taken from production.
 
-### 3. Developer tooling for AI-assisted work and scale AI-assisted work
+### 3. Developer tooling for AI-assisted work
 
 Good process needs good tooling around the people using it, and I build that too.
 
