@@ -2,37 +2,38 @@
 
 **Hands-on Software Engineering Manager** · Saratoga Springs, UT · [LinkedIn](https://www.linkedin.com/in/philipsalter)
 
-I lead small engineering teams and still write code. 8+ years of full-stack work on SaaS products and internal platforms, with a current focus on spec-driven, AI-assisted delivery: clear specs up front, automated quality gates, and human approval where it matters.
+Engineering management isn't status meetings and ticket hygiene. It's designing the specs, automated quality gates, and developer tooling that let a small team, and the AI coding agents working beside it, ship safely at high velocity. I lead small teams, still write code, and build the systems I ask my teams to rely on.
 
-## Featured projects
+## The story across my repos
 
-### [Engineering Delivery Playbook](https://github.com/psalt21/engineering-delivery-playbook)
+### 1. Define the operating system, then enforce it in code
 
-A spec-driven, AI-assisted delivery workflow with automated QA and security gates, captioned visual verification before code review, and human approval before anything ships.
+**[Engineering Delivery Playbook](https://github.com/psalt21/engineering-delivery-playbook)** is how I run delivery: written specs before work starts, machine-checkable quality gates, a recorded Prove-It that shows behavior before anyone reads the diff, and human approval before anything ships. The same rules apply to engineers and AI agents.
 
-**▶ [Try the 30-second interactive walkthrough](https://psalt21.github.io/engineering-delivery-playbook/)**
+**▶ [Try the 30-second interactive walkthrough](https://psalt21.github.io/engineering-delivery-playbook/)** and watch the API stop an agent from skipping proof or approving its own work.
 
-### [RadDash](https://github.com/psalt21/raddash-architecture)
+A process nobody enforces is a suggestion, so I built the enforcement: **[RadDash](https://github.com/psalt21/engineering-delivery-playbook/tree/main/raddash)**, a custom API-first delivery tracker. It runs lane preconditions, captioned Prove-It verification videos, bot vs. human time accounting, and webhook-driven agent loops in production. The app repo is private; the [architecture, UI walkthrough, and four tested code patterns](https://github.com/psalt21/engineering-delivery-playbook/tree/main/raddash) are public.
 
-The custom API-first delivery tracker I built to enforce ticket lane preconditions, host captioned Prove-It verification videos, and drive AI agent automation through idempotent webhooks. The production app repo is private. **[Architecture, UI walkthrough, and tested code patterns →](https://github.com/psalt21/raddash-architecture)**
+### 2. Equip engineers and scale AI-assisted work
 
-### Other projects
+Good process needs good tooling around the people using it, and I build that too.
 
-| Project | What it is |
+| Project | Why it's part of the story |
 | --- | --- |
-| [cursorhub](https://github.com/psalt21/cursorhub) | macOS menu bar app for switching Cursor IDE projects, keeping chat history intact, and managing a reusable prompt library. |
-| [signal-scout](https://github.com/psalt21/signal-scout) | macOS menu bar app that pulls RSS feeds on a topic, scores items by relevance, and learns from thumbs up/down feedback. |
+| [**cursorhub**](https://github.com/psalt21/cursorhub) | A macOS menu bar app for [Cursor IDE](https://cursor.sh). It fixes a daily friction point (losing chat history when a project is opened differently) and gives a team a shared, reusable prompt library. That is how good AI-assisted practices spread beyond one person. |
+| [**signal-scout**](https://github.com/psalt21/signal-scout) | A macOS menu bar app that watches RSS feeds for one topic, "AI engineering processes and productivity systems", summarizes new items, and learns from thumbs up/down. It keeps my own practice current as the tools change quickly. |
+
+## How I lead and build
+
+- **Spec first.** If acceptance criteria aren't written, the work isn't ready to start.
+- **Machines check what machines can check.** CI, security scans, and API gates run before a person spends attention.
+- **Verify behavior, then review code.** A short recording settles "does it do what we asked?" so review can focus on "is it sound?"
+- **Fix the system, not the person.** When a defect escapes, I tighten the gate that should have caught it.
 
 ## Stack
 
 TypeScript · JavaScript · React · Next.js · Node.js · Python · SQL / MongoDB · GitHub Actions
 
-## Working style
-
-- Write the spec before the code.
-- Let machines check what machines can check.
-- Verify behavior first, then review the code.
-
 ## Contact
 
-[linkedin.com/in/philipsalter](https://www.linkedin.com/in/philipsalter)
+[linkedin.com/in/philipsalter](https://www.linkedin.com/in/philipsalter) · [github.com/psalt21](https://github.com/psalt21)
