@@ -33,7 +33,7 @@ The [**Playbook**](https://github.com/psalt21/engineering-delivery-playbook) is 
 
 ## Stack
 
-TypeScript · JavaScript · React · Next.js · Node.js · Python · SQL / MongoDB · GitHub Actions
+TypeScript · JavaScript · React · Next.js · Node.js · Swift · Python · SQL / MongoDB · GitHub Actions
 
 ## Background & contact
 
