@@ -10,7 +10,7 @@ Most of my production engineering work lives in private company repositories, so
 
 | Project | What it is |
 | --- | --- |
-| [engineering-delivery-playbook](https://github.com/psalt21/engineering-delivery-playbook) | A spec-driven, AI-assisted delivery workflow with automated QA/security gates, visual verification before code review, and reusable templates. |
+| [engineering-delivery-playbook](https://github.com/psalt21/engineering-delivery-playbook) | A spec-driven, AI-assisted delivery workflow with automated QA/security gates, visual verification before code review, and the custom API-first delivery tracker I built to enforce those gates and drive AI agent automation through webhooks and a REST API. |
 | [cursorhub](https://github.com/psalt21/cursorhub) | macOS menu bar app for switching Cursor IDE projects, keeping chat history intact, and managing a reusable prompt library. |
 | [signal-scout](https://github.com/psalt21/signal-scout) | macOS menu bar app that pulls RSS feeds on a topic, scores items by relevance, and learns from thumbs up/down feedback. |
 | [movie-reviewer-app](https://github.com/psalt21/movie-reviewer-app) | Early-stage Next.js app with sign-up/login (credentials, Google, GitHub) and movie search. Work in progress. |
