@@ -12,9 +12,9 @@ A spec-driven, AI-assisted delivery workflow with automated QA and security gate
 
 **▶ [Try the 30-second interactive walkthrough](https://psalt21.github.io/engineering-delivery-playbook/)**
 
-### RadDash *(private repo)*
+### [RadDash](https://github.com/psalt21/raddash-architecture)
 
-The custom API-first delivery tracker I built to enforce ticket lane preconditions, host captioned Prove-It verification videos, and drive AI agent automation through idempotent webhooks.
+The custom API-first delivery tracker I built to enforce ticket lane preconditions, host captioned Prove-It verification videos, and drive AI agent automation through idempotent webhooks. The production app repo is private. **[Architecture, UI walkthrough, and tested code patterns →](https://github.com/psalt21/raddash-architecture)**
 
 ### Other projects
 
