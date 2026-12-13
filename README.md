@@ -15,25 +15,31 @@ Pick a path by how much time you have. Each card opens the work.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-walkthrough-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/cards/start-walkthrough-light.png">
-  <img alt="Quick proof, about 30 seconds: live interactive walkthrough. Click through a real gate stopping an AI agent from skipping verification or approving its own work." src="docs/cards/start-walkthrough-light.png" width="360">
+  <img alt="Quick proof, about 30 seconds: live interactive walkthrough. Click through a real gate stopping an AI agent from skipping verification or approving its own work. Link: Watch the walkthrough ↗." src="docs/cards/start-walkthrough-light.png" width="360">
 </picture>
 </a>
+
+**[Watch the walkthrough ↗](https://psalt21.github.io/engineering-delivery-playbook/)**
 
 <a href="https://github.com/psalt21/engineering-delivery-playbook">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-playbook-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/cards/start-playbook-light.png">
-  <img alt="Operating model, about 2 minutes: Engineering Delivery Playbook. Spec-first operating rules, workflow diagrams, the CI gate engine, and why the human side matters more now." src="docs/cards/start-playbook-light.png" width="360">
+  <img alt="Operating model, about 2 minutes: Engineering Delivery Playbook. Spec-first operating rules, workflow diagrams, the CI gate engine, and why the human side matters more now. Link: Open the playbook ↗." src="docs/cards/start-playbook-light.png" width="360">
 </picture>
 </a>
+
+**[Open the playbook ↗](https://github.com/psalt21/engineering-delivery-playbook)**
 
 <a href="https://github.com/psalt21/raddash-architecture">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-raddash-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/cards/start-raddash-light.png">
-  <img alt="Architecture, about 3 minutes: RadDash Architecture. The API-first tracker that enforces the playbook with lane gates, captioned Prove-It videos, bot vs. human time, and webhook-driven agents." src="docs/cards/start-raddash-light.png" width="360">
+  <img alt="Architecture, about 3 minutes: RadDash Architecture. The API-first tracker that enforces the playbook with lane gates, captioned Prove-It videos, bot vs. human time, and webhook-driven agents. Link: See the architecture ↗." src="docs/cards/start-raddash-light.png" width="360">
 </picture>
 </a>
+
+**[See the architecture ↗](https://github.com/psalt21/raddash-architecture)**
 
 ## How I lead and build
 
@@ -65,25 +71,31 @@ Different industries, platforms, and failure modes. One gate-enforced delivery s
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/cards/built-field-ops-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/cards/built-field-ops-light.png">
-  <img alt="B2B field operations SaaS, 44 tests: Field Ops Architecture. Web and mobile PWA with TypeScript, Next.js, and ERP. Multi-role RBAC scoping, offline-resilient mobile rollups, role-gated deficiency workflows, and idempotent ERP billing sync." src="docs/cards/built-field-ops-light.png" width="360">
+  <img alt="B2B field operations SaaS, 44 tests: Field Ops Architecture. Web and mobile PWA with TypeScript, Next.js, and ERP. Multi-role RBAC scoping, offline-resilient mobile rollups, role-gated deficiency workflows, and idempotent ERP billing sync. Link: See Field Ops ↗." src="docs/cards/built-field-ops-light.png" width="360">
 </picture>
 </a>
+
+**[See Field Ops ↗](https://github.com/psalt21/field-ops-architecture)**
 
 <a href="https://github.com/psalt21/techdeck-architecture">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/cards/built-techdeck-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/cards/built-techdeck-light.png">
-  <img alt="Live show control, 42 tests: TechDeck Architecture. Native macOS and iOS with Swift, AVAudioEngine, and DMX. Real-time audio and lighting cues, hardware show-safety isolation, and local-network companion remote sync." src="docs/cards/built-techdeck-light.png" width="360">
+  <img alt="Live show control, 42 tests: TechDeck Architecture. Native macOS and iOS with Swift, AVAudioEngine, and DMX. Real-time audio and lighting cues, hardware show-safety isolation, and local-network companion remote sync. Link: See TechDeck ↗." src="docs/cards/built-techdeck-light.png" width="360">
 </picture>
 </a>
+
+**[See TechDeck ↗](https://github.com/psalt21/techdeck-architecture)**
 
 <a href="https://github.com/psalt21/raddash-architecture">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/cards/built-raddash-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/cards/built-raddash-light.png">
-  <img alt="Delivery tooling: RadDash Architecture. API-first TypeScript web app enforcing lane preconditions, captioned Prove-It videos, bot vs. human time accounting, and webhook-driven agent loops." src="docs/cards/built-raddash-light.png" width="360">
+  <img alt="Delivery tooling: RadDash Architecture. API-first TypeScript web app enforcing lane preconditions, captioned Prove-It videos, bot vs. human time accounting, and webhook-driven agent loops. Link: See RadDash architecture ↗." src="docs/cards/built-raddash-light.png" width="360">
 </picture>
 </a>
+
+**[See RadDash architecture ↗](https://github.com/psalt21/raddash-architecture)**
 
 A process nobody enforces is just a suggestion. [**RadDash**](https://github.com/psalt21/raddash-architecture) puts the [**Playbook**](https://github.com/psalt21/engineering-delivery-playbook) into software, and [**Field Ops**](https://github.com/psalt21/field-ops-architecture) and [**TechDeck**](https://github.com/psalt21/techdeck-architecture) show it delivering across very different domains and stacks.
 
@@ -93,17 +105,21 @@ A process nobody enforces is just a suggestion. [**RadDash**](https://github.com
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/cards/util-cursorhub-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/cards/util-cursorhub-light.png">
-  <img alt="cursorhub, a macOS menu bar app: preserves Cursor chat history across workspace layouts and gives a team a shared, reusable prompt library." src="docs/cards/util-cursorhub-light.png" width="360">
+  <img alt="cursorhub, a macOS menu bar app: preserves Cursor chat history across workspace layouts and gives a team a shared, reusable prompt library. Link: Open cursorhub ↗." src="docs/cards/util-cursorhub-light.png" width="360">
 </picture>
 </a>
+
+**[Open cursorhub ↗](https://github.com/psalt21/cursorhub)**
 
 <a href="https://github.com/psalt21/signal-scout">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/cards/util-signal-scout-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/cards/util-signal-scout-light.png">
-  <img alt="signal-scout, a macOS menu bar app: tracks RSS feeds on AI engineering and productivity, summarizes new items, and learns from thumbs up/down." src="docs/cards/util-signal-scout-light.png" width="360">
+  <img alt="signal-scout, a macOS menu bar app: tracks RSS feeds on AI engineering and productivity, summarizes new items, and learns from thumbs up/down. Link: Open signal-scout ↗." src="docs/cards/util-signal-scout-light.png" width="360">
 </picture>
 </a>
+
+**[Open signal-scout ↗](https://github.com/psalt21/signal-scout)**
 
 ## Stack
 
