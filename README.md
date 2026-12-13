@@ -32,6 +32,13 @@ Because a process nobody enforces is just a suggestion, [**RadDash**](https://gi
 - **Machines check what machines can check.** CI, security scans, and API gates run before a person spends attention.
 - **Verify behavior, then review code.** A short recording settles "does it do what we asked?" so code review stays focused on "is it sound?"
 - **Fix the system, not the person.** When a defect escapes, tighten the gate that should have caught it.
+- **Read the people, not just the numbers.** Hesitation in a standup or friction in a handoff is data too. Reliable metrics free up the time to notice it.
+
+### Why the human side matters more now
+
+Once a team embraces AI-assisted development and a delivery process that guides the flow, metrics stop being the hard part. They're easier to gather and reliably a given. The bottleneck shifts to human communication and disorganization, which leaves more room than ever to pay attention to people.
+
+By "feelings" I don't mean being emotional. I mean human signals (hesitation, friction, alignment, morale) that surface problems before a dashboard does. Reliable data shows what happened. Those signals show why, and what's coming next. Pairing the two is how a team gets better output and reaches the next level of delivery effectiveness.
 
 ## Developer utilities *(~1 min each)*
 
