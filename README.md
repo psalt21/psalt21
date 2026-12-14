@@ -12,18 +12,20 @@ I lead small teams, still write production code, and build the systems I ask my 
 Three places to start: the operating model, and two systems built with it. Each card opens the work.
 
 <p>
-<a href="https://github.com/psalt21/engineering-delivery-playbook"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-playbook-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-playbook-light.png"><img alt="Operating model: Engineering Delivery Playbook. Spec-first operating rules, workflow diagrams, the CI gate engine, and why the human side matters more now. Link: Open the playbook ↗." src="docs/cards/start-playbook-light.png" width="276"></picture></a>
-<a href="https://github.com/psalt21/field-ops-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-field-ops-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-field-ops-light.png"><img alt="B2B field operations SaaS, 44 tests: Field Ops Architecture. Web and mobile PWA with TypeScript, Next.js, and ERP. Multi-role RBAC scoping, offline-resilient mobile rollups, role-gated deficiency workflows, and idempotent ERP billing sync. Link: See Field Ops ↗." src="docs/cards/start-field-ops-light.png" width="276"></picture></a>
-<a href="https://github.com/psalt21/raddash-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-raddash-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-raddash-light.png"><img alt="Architecture: RadDash Architecture. The API-first tracker that enforces the playbook: lane gates, captioned Prove-It videos, bot vs. human time, and webhook-driven agents. Link: See the architecture ↗." src="docs/cards/start-raddash-light.png" width="276"></picture></a>
+<a href="https://github.com/psalt21/engineering-delivery-playbook"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-playbook-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-playbook-light.png"><img alt="Operating model: Engineering Delivery Playbook. Spec-first operating rules, workflow diagrams, the CI gate engine, and why the human side matters more now." src="docs/cards/start-playbook-light.png" width="276"></picture></a>
+<a href="https://github.com/psalt21/field-ops-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-field-ops-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-field-ops-light.png"><img alt="B2B field operations SaaS, 44 tests: Field Ops Architecture. Web and mobile PWA with TypeScript, Next.js, and ERP. Multi-role RBAC scoping, offline-resilient mobile rollups, role-gated deficiency workflows, and idempotent ERP billing sync." src="docs/cards/start-field-ops-light.png" width="276"></picture></a>
+<a href="https://github.com/psalt21/raddash-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-raddash-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-raddash-light.png"><img alt="Architecture: RadDash Architecture. The API-first tracker that enforces the playbook: lane gates, captioned Prove-It videos, bot vs. human time, and webhook-driven agents." src="docs/cards/start-raddash-light.png" width="276"></picture></a>
 </p>
 
 ## How I lead and build
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/cards/how-i-lead-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/cards/how-i-lead-light.png">
-  <img alt="Five principles. 01 Spec first: if acceptance criteria aren't written, the work isn't ready to start. 02 Machines first: CI, security scans, and API gates run before a person spends attention. 03 Behavior, then code: a short recording settles does it do what we asked, so code review stays on is it sound. 04 Fix the system: when a defect escapes, tighten the gate that should have caught it, not the person. 05 Read the people: hesitation in a standup or friction in a handoff is data too, and reliable metrics free up the time to notice it." src="docs/cards/how-i-lead-light.png" width="360">
-</picture>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/lead-01-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/lead-01-light.png"><img alt="01 Spec first: if acceptance criteria aren't written, the work isn't ready to start." src="docs/cards/lead-01-light.png" width="276"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/lead-02-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/lead-02-light.png"><img alt="02 Machines first: CI, security scans, and API gates run before a person spends attention." src="docs/cards/lead-02-light.png" width="276"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/lead-03-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/lead-03-light.png"><img alt="03 Behavior, then code: a short recording settles does it do what we asked, so code review stays on is it sound." src="docs/cards/lead-03-light.png" width="276"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/lead-04-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/lead-04-light.png"><img alt="04 Fix the system: when a defect escapes, tighten the gate that should have caught it, not the person." src="docs/cards/lead-04-light.png" width="276"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/lead-05-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/lead-05-light.png"><img alt="05 Read the people: hesitation in a standup or friction in a handoff is data too, and reliable metrics free up the time to notice it." src="docs/cards/lead-05-light.png" width="276"></picture>
+</p>
 
 ## Why the human side matters more now
 
@@ -31,11 +33,11 @@ Once a team embraces AI-assisted development and a delivery process that guides 
 
 The bottleneck shifts to human communication and disorganization, which leaves more room than ever to pay attention to people.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/cards/human-side-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/cards/human-side-light.png">
-  <img alt="Reliable data shows what happened, plus human signals (hesitation, friction, alignment, morale) show why and what's next, equals better output: read the numbers alongside what you see and hear, then fix the process, not the person." src="docs/cards/human-side-light.png" width="360">
-</picture>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/human-01-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/human-01-light.png"><img alt="Reliable data: shows what happened. With AI-assisted development and a gated delivery process, metrics are easier to gather and reliably a given." src="docs/cards/human-01-light.png" width="276"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/human-02-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/human-02-light.png"><img alt="Human signals: show why, and what's next. Hesitation, friction, alignment, and morale surface problems before a dashboard does. Not emotion: early warnings." src="docs/cards/human-02-light.png" width="276"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/human-03-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/human-03-light.png"><img alt="Next level: better output, sooner. Read the numbers alongside what you see and hear, then fix the process, not the person." src="docs/cards/human-03-light.png" width="276"></picture>
+</p>
 
 By "feelings" I don't mean being emotional. I mean human signals that surface problems before a dashboard does. Pairing the two is how a team gets better output and reaches the next level of delivery effectiveness.
 
@@ -44,7 +46,7 @@ By "feelings" I don't mean being emotional. I mean human signals that surface pr
 Different industries, platforms, and failure modes. One gate-enforced delivery system shipping real software across all three.
 
 <p>
-<a href="https://github.com/psalt21/techdeck-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/built-techdeck-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/built-techdeck-light.png"><img alt="Live show control, 42 tests: TechDeck Architecture. Native macOS and iOS with Swift, AVAudioEngine, and DMX. Real-time audio and lighting cues, hardware show-safety isolation, and local-network companion remote sync. Link: See TechDeck ↗." src="docs/cards/built-techdeck-light.png" width="276"></picture></a>
+<a href="https://github.com/psalt21/techdeck-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/built-techdeck-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/built-techdeck-light.png"><img alt="Live show control, 42 tests: TechDeck Architecture. Native macOS and iOS with Swift, AVAudioEngine, and DMX. Real-time audio and lighting cues, hardware show-safety isolation, and local-network companion remote sync." src="docs/cards/built-techdeck-light.png" width="276"></picture></a>
 </p>
 
 A process nobody enforces is just a suggestion. [**RadDash**](https://github.com/psalt21/raddash-architecture) puts the [**Playbook**](https://github.com/psalt21/engineering-delivery-playbook) into software, and [**Field Ops**](https://github.com/psalt21/field-ops-architecture) and [**TechDeck**](https://github.com/psalt21/techdeck-architecture) show it delivering across very different domains and stacks.
