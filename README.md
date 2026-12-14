@@ -21,7 +21,7 @@ I lead small teams, still write production code, and build the systems I ask my 
 
 With AI-assisted development and a gated process, metrics are easy to get, so the bottleneck moves to communication, and that's where I put more of my attention.
 
-## Start here
+## Go deeper
 
 Three places to start: the operating model, and two systems built with it. Each card opens the work.
 
