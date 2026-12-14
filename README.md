@@ -23,7 +23,7 @@ With AI-assisted development and a gated process, metrics are easy to get, so th
 
 ## Go deeper
 
-Three places to start: the operating model, and two systems built with it. Each card opens the work.
+The operating model, and two systems built with it. Each card opens the work.
 
 <p>
 <a href="https://github.com/psalt21/engineering-delivery-playbook"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-playbook-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-playbook-light.png"><img alt="Operating model: Engineering Delivery Playbook. Spec-first operating rules, workflow diagrams, the CI gate engine, and why the human side matters more now." src="docs/cards/start-playbook-light.png" width="276"></picture></a>
