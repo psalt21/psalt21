@@ -22,9 +22,33 @@ Different industries, different platforms, different failure modes — one disci
 | :--- | :--- | :--- |
 | [**Field Ops Architecture**](https://github.com/psalt21/field-ops-architecture) | **B2B Field Operations SaaS**<br>Web + Mobile PWA · TypeScript, Next.js, ERP | Production-proven multi-role RBAC scoping, offline-resilient mobile unit rollups, role-gated deficiency workflows, and idempotent ERP billing sync *(44 tests)* |
 | [**TechDeck Architecture**](https://github.com/psalt21/techdeck-architecture) | **Live Entertainment & Show Control**<br>Native macOS + iOS · Swift, `AVAudioEngine`, DMX | Real-time audio and lighting cue execution, hardware show-safety isolation, and local-network companion remote sync *(42 tests)* |
-| [**RadDash Architecture**](https://github.com/psalt21/raddash-architecture) | **Engineering Productivity & Delivery**<br>API-First Web App · TypeScript | Custom delivery tracker enforcing lane preconditions, captioned Prove-It verification videos, bot vs. human time accounting, and webhook-driven agent loops |
+| [**RadDash Architecture**](https://github.com/psalt21/raddash-architecture) | **Engineering Productivity & Delivery**<br>API-First Web App · TypeScript | Custom delivery tracker that flexes from fully human-led to maximum AI automation under the same gates: lane preconditions, captioned Prove-It videos, bot vs. human time accounting, and webhook-driven agent loops |
 
 Because a process nobody enforces is just a suggestion, [**RadDash**](https://github.com/psalt21/raddash-architecture) operationalizes the [**Playbook**](https://github.com/psalt21/engineering-delivery-playbook) — and [**Field Ops**](https://github.com/psalt21/field-ops-architecture) and [**TechDeck**](https://github.com/psalt21/techdeck-architecture) show that same system delivering production software across completely different domains and tech stacks.
+
+## RadDash: one system, any level of automation
+
+I designed RadDash, the delivery system and sprint board my team ran on at a construction company. Four engineers, including me, and a product designer used it to manage a mixed human and AI workflow in one place.
+
+Its strength is flexibility. It supports fully human-led development, maximum AI automation inside one engineer's own workflow, and everything in between, with the same quality gates either way.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/cards/raddash-flex-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/cards/raddash-flex-light.png">
+  <img alt="One system, any level of automation. Human-led: people write, build, and review. Mixed: developers hand pieces of work to AI agents and keep the rest. AI-automated: an individual contributor lets agents carry a ticket from spec to pull request while a person still approves it. The same gates apply at every level: a written spec, automated QA and security checks, a recorded Prove-It verification, human code review and approval before merge, and a large automated test suite enforced in CI." src="docs/cards/raddash-flex-light.png" width="360">
+</picture>
+
+The gates sit in front of a field-operations app that supported 54 active users and tracked tens of millions of dollars across 92 construction projects, backed by a ~9,400-test suite enforced in CI and no production downtime from our code.
+
+It also grew past engineering. Software management, developers, product, stakeholders, and end users all feed the same process. Stakeholders follow project status and raise needs, and the field-operations app has RadDash built in, so end users send feedback, bug reports, and feature requests from inside the app they are reporting on. Each one lands automatically in the RadDash review inbox to be refined before it is pulled into a sprint.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/cards/raddash-feeds-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/cards/raddash-feeds-light.png">
+  <img alt="How the process is fed. End users report feedback, bugs, and feature requests from inside the field-operations app, and stakeholders follow status and raise needs. Everything lands automatically in the RadDash review inbox to be refined, then is pulled into the sprint, where software management, developers, and product work it, human-led or AI-automated." src="docs/cards/raddash-feeds-light.png" width="360">
+</picture>
+
+The architecture, UI, and tested patterns are in [**RadDash Architecture**](https://github.com/psalt21/raddash-architecture).
 
 ## How I lead and build
 
