@@ -28,17 +28,7 @@ Three places to start: the operating model, and two systems built with it. Each 
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/lead-06-keep-people-talking-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/lead-06-keep-people-talking-light.png"><img alt="Always, keep people talking: feedback early, often and from the source, in the spec, the build, the approval, from users and from stakeholders." src="docs/cards/lead-06-keep-people-talking-light.png" width="276"></picture>
 </p>
 
-## Why the human side matters more now
-
-Once a team embraces AI-assisted development and a delivery process that guides the flow, metrics stop being the hard part. They're easier to gather and reliably a given.
-
-The bottleneck shifts to human communication and disorganization, which leaves more room than ever to pay attention to people.
-
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/human-01-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/human-01-light.png"><img alt="Reliable data: shows what happened. With AI-assisted development and a gated delivery process, metrics are easier to gather and reliably a given." src="docs/cards/human-01-light.png" width="276"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/human-02-early-warnings-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/human-02-early-warnings-light.png"><img alt="Human signals: show why, and what's next. Hesitation, friction, alignment, and morale surface problems before a dashboard does. These are early warnings, not emotions." src="docs/cards/human-02-early-warnings-light.png" width="276"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/human-03-improve-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/human-03-improve-light.png"><img alt="Next level: better output, sooner. Read the numbers alongside what you see and hear, then improve the process." src="docs/cards/human-03-improve-light.png" width="276"></picture>
-</p>
+With AI-assisted development and a gated process, metrics are easy to get, so the bottleneck moves to communication, and that's where I put more of my attention.
 
 ## Built with this process
 
