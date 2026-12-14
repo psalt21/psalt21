@@ -7,16 +7,6 @@ Engineering management is more than status meetings and ticket tracking. It's de
 
 I lead small teams, still write production code, and build the systems I ask my teams to rely on.
 
-## Start here
-
-Three places to start: the operating model, and two systems built with it. Each card opens the work.
-
-<p>
-<a href="https://github.com/psalt21/engineering-delivery-playbook"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-playbook-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-playbook-light.png"><img alt="Operating model: Engineering Delivery Playbook. Spec-first operating rules, workflow diagrams, the CI gate engine, and why the human side matters more now." src="docs/cards/start-playbook-light.png" width="276"></picture></a>
-<a href="https://github.com/psalt21/field-ops-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-field-ops-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-field-ops-light.png"><img alt="B2B field operations SaaS, 44 tests: Field Ops Architecture. Web and mobile PWA with TypeScript, Next.js, and ERP. Multi-role RBAC scoping, offline-resilient mobile rollups, role-gated deficiency workflows, and idempotent ERP billing sync." src="docs/cards/start-field-ops-light.png" width="276"></picture></a>
-<a href="https://github.com/psalt21/raddash-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-raddash-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-raddash-light.png"><img alt="Architecture: RadDash Architecture. The API-first tracker that enforces the playbook: lane gates, captioned Prove-It videos, bot vs. human time, and webhook-driven agents." src="docs/cards/start-raddash-light.png" width="276"></picture></a>
-</p>
-
 ## How I lead and build
 
 <p>
@@ -29,6 +19,16 @@ Three places to start: the operating model, and two systems built with it. Each 
 </p>
 
 With AI-assisted development and a gated process, metrics are easy to get, so the bottleneck moves to communication, and that's where I put more of my attention.
+
+## Start here
+
+Three places to start: the operating model, and two systems built with it. Each card opens the work.
+
+<p>
+<a href="https://github.com/psalt21/engineering-delivery-playbook"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-playbook-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-playbook-light.png"><img alt="Operating model: Engineering Delivery Playbook. Spec-first operating rules, workflow diagrams, the CI gate engine, and why the human side matters more now." src="docs/cards/start-playbook-light.png" width="276"></picture></a>
+<a href="https://github.com/psalt21/field-ops-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-field-ops-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-field-ops-light.png"><img alt="B2B field operations SaaS, 44 tests: Field Ops Architecture. Web and mobile PWA with TypeScript, Next.js, and ERP. Multi-role RBAC scoping, offline-resilient mobile rollups, role-gated deficiency workflows, and idempotent ERP billing sync." src="docs/cards/start-field-ops-light.png" width="276"></picture></a>
+<a href="https://github.com/psalt21/raddash-architecture"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/start-raddash-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/start-raddash-light.png"><img alt="Architecture: RadDash Architecture. The API-first tracker that enforces the playbook: lane gates, captioned Prove-It videos, bot vs. human time, and webhook-driven agents." src="docs/cards/start-raddash-light.png" width="276"></picture></a>
+</p>
 
 ## Built with this process
 
