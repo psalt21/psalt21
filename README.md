@@ -40,8 +40,6 @@ The bottleneck shifts to human communication and disorganization, which leaves m
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/cards/human-03-improve-dark.png"><source media="(prefers-color-scheme: light)" srcset="docs/cards/human-03-improve-light.png"><img alt="Next level: better output, sooner. Read the numbers alongside what you see and hear, then improve the process." src="docs/cards/human-03-improve-light.png" width="276"></picture>
 </p>
 
-By "feelings" I don't mean being emotional. I mean human signals that surface problems before a dashboard does. Pairing the two helps a team get better output and deliver better.
-
 ## Built with this process
 
 Different industries, platforms, and failure modes. One gate-enforced delivery system shipping real software across all three.
